@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only this site's own files may load or run. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Cadence</title>
+  <meta name="description" content="Personal habit tracker that works offline.">
+  <meta name="theme-color" content="#0f1020">
+  <meta name="color-scheme" content="dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app">
+    <nav id="nav" class="sidebar" aria-label="Main"></nav>
+    <main id="main" class="main"></main>
+  </div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <noscript>Cadence needs JavaScript.</noscript>
+  <script src="js/version.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
